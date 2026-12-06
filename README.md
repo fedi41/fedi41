@@ -4,7 +4,7 @@
 
 I am **Fedor**, 14y, also known as **fedi41**. Here is all my coding stuff :D
 
-### [> My portfolio <](https://fedi41.github.io)
+### [fedi41.com](https://fedi41.com)
 
 
 ## Skills
